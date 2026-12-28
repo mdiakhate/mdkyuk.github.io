@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Moussa DIAKHATE</title>
-  <meta content="" name="description">
+  <meta content="Online CV of Moussa Diakhate, senior software engineer and technical lead at FONGIP in Dakar, with ten years of experience in software development and quality assurance." name="description">
   <meta content="" name="keywords">
 
   <!-- Favicons -->
@@ -26,6 +26,36 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- Portfolio section: same-size frames, each logo shown whole -->
+  <style>
+    .portfolio .portfolio-content {
+      height: 220px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #ffffff;
+      box-shadow: 0px 0px 20px color-mix(in srgb, var(--default-color), transparent 90%);
+    }
+
+    .portfolio .portfolio-content img {
+      width: 62%;
+      height: 120px;
+      object-fit: contain;
+      transform: scale(var(--zoom, 1));
+    }
+
+    .portfolio .portfolio-content:hover img {
+      transform: scale(calc(var(--zoom, 1) * 1.1));
+    }
+
+    .portfolio .portfolio-content .portfolio-info p {
+      margin: 0;
+      padding: 0 12px;
+      font-size: 14px;
+      line-height: 1.4;
+    }
+  </style>
 
   <!-- =======================================================
   * Template Name: iPortfolio
@@ -98,7 +128,7 @@
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
         <h2>Moussa Diakhate</h2>
-        <p>I'm <span class="typed" data-typed-items="Quality Assurance Engineer, Software Development Engineer in Test, Freelancer, Automation Tester, QA Manager">QA Manager</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
+        <p>I'm <span class="typed" data-typed-items="IT Project Manager, Quality Assurance Engineer, Software Development Engineer in Test, Software Developer, Technical Lead, Automation Tester, QA Manager">IT Project Manager</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
       </div>
 
     </section><!-- /Hero Section -->
@@ -109,9 +139,9 @@
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>About</h2>
-        <p>As an old full-stack developer, I was able to work in the various phases of building websites, web applications, mobile applications or software in general. Once I've actively participated in all these phases before and during my specialization in testing, I'm in a position to globally ensure the quality requirements of these different types of applications. <br> <br> Thanks to my 8 years' experience, in almost all cases I'm able to come up with hard-hitting value propositions that strike a reasonable balance between the optimum level of quality required and the budget invested in the project. In other words, my aim is to combine the satisfaction of site or software users with that of management. <br><br>
+        <p>As an old full-stack developer, I was able to work in the various phases of building websites, web applications, mobile applications or software in general. Once I've actively participated in all these phases before and during my specialization in testing, I'm in a position to globally ensure the quality requirements of these different types of applications. <br> <br> Thanks to my 10 years' experience, in almost all cases I'm able to come up with hard-hitting value propositions that strike a reasonable balance between the optimum level of quality required and the budget invested in the project. In other words, my aim is to combine the satisfaction of site or software users with that of management. <br><br>
 
-My involvement in customer projects can range from a few days to several years, depending on requirements. In fact, my role as a freelance consultant is not only to advise, but also to provide concrete solutions in line with the customer's requirements.</p>
+My involvement in customer projects can range from a few days to several years, depending on requirements. In fact, my role is not only to advise, but also to provide concrete solutions in line with the customer's requirements.</p>
       </div><!-- End Section Title -->
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
@@ -125,21 +155,23 @@ My involvement in customer projects can range from a few days to several years, 
             <p class="fst-italic py-3">
              I specialize in software quality. I understand that in today's environment, ensuring software quality is crucial to maintaining end-user satisfaction, operational efficiency and budgetary effectiveness.
             </p>
+            <p>
+              Since March 2024, I have been technical lead at FONGIP, Senegal's priority investment guarantee fund, where I design, build and deploy the institution's applications.
+            </p>
             <div class="row">
               <div class="col-lg-6">
                 <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>Juin 1989</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Website:</strong> <span>N/A</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>June 1989</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Position:</strong> <span>Technical Lead, FONGIP</span></li>
                   <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+221 776978989</span></li>
                   <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Dakar, SENEGAL</span></li>
                 </ul>
               </div>
               <div class="col-lg-6">
                 <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span>35</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span id="age">37</span></li>
                   <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>Master</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>ubuntukemet@gmail.com</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Freelance:</strong> <span>Available</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>moussa8913@gmail.com</span></li>
                 </ul>
               </div>
             </div>
@@ -210,14 +242,97 @@ My involvement in customer projects can range from a few days to several years, 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>Skills</h2>
-        <p>Here's a short list of the skills required to carry out the various services, and my level of expertise in each of them</p>
+        <p>From steering projects to writing and testing code, here are the skills I bring, followed by my level of expertise.</p>
       </div><!-- End Section Title -->
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
 
+        <!-- Skill groups, same style as the Services section -->
+        <div class="services mb-5">
+          <div class="row gy-4">
+
+            <div class="col-lg-4 col-md-6 service-item d-flex">
+              <div class="icon flex-shrink-0"><i class="bi bi-diagram-3"></i></div>
+              <div>
+                <h4 class="title">IT leadership and governance</h4>
+                <p class="description">Information system planning, terms of reference and specifications, vendor management, change management and reporting.</p>
+              </div>
+            </div><!-- End Skill Group -->
+
+            <div class="col-lg-4 col-md-6 service-item d-flex">
+              <div class="icon flex-shrink-0"><i class="bi bi-kanban"></i></div>
+              <div>
+                <h4 class="title">Project and team management</h4>
+                <p class="description">Projects led from design to production: planning, workload estimates, milestones and risk management. Team supervision, coordination of development teams and skills development. Agile (Scrum, SAFe) and V-model.</p>
+              </div>
+            </div><!-- End Skill Group -->
+
+            <div class="col-lg-4 col-md-6 service-item d-flex">
+              <div class="icon flex-shrink-0"><i class="bi bi-hdd-network"></i></div>
+              <div>
+                <h4 class="title">Architecture and integration</h4>
+                <p class="description">Needs analysis, UML and business process modelling, application architecture. REST, SOAP, GraphQL and file exchanges, data migration, Docker, Dokploy, Jenkins and GitLab CI.</p>
+              </div>
+            </div><!-- End Skill Group -->
+
+            <div class="col-lg-4 col-md-6 service-item d-flex">
+              <div class="icon flex-shrink-0"><i class="bi bi-code-slash"></i></div>
+              <div>
+                <h4 class="title">Development and data</h4>
+                <p class="description">Java 11, J2EE, Spring Boot, Python 3, JavaScript, Angular, Node.js, PHP, Symfony, Odoo and Joget. PostgreSQL, Oracle and PL/SQL, MySQL, MongoDB, Grafana and Metabase.</p>
+              </div>
+            </div><!-- End Skill Group -->
+
+            <div class="col-lg-4 col-md-6 service-item d-flex">
+              <div class="icon flex-shrink-0"><i class="bi bi-shield-check"></i></div>
+              <div>
+                <h4 class="title">Quality and security</h4>
+                <p class="description">Test strategy and plans, acceptance testing, coordination of tests and releases. RestAssured, Tosca, Cucumber, JMeter, JProfiler, SonarQube and Keycloak.</p>
+              </div>
+            </div><!-- End Skill Group -->
+
+            <div class="col-lg-4 col-md-6 service-item d-flex">
+              <div class="icon flex-shrink-0"><i class="bi bi-cpu"></i></div>
+              <div>
+                <h4 class="title">Agentic AI</h4>
+                <p class="description">Code generation and review, data extraction and processing, test cases and deliverable checks. Decision support, with rules for use on sensitive data.</p>
+              </div>
+            </div><!-- End Skill Group -->
+
+          </div>
+        </div>
+
         <div class="row skills-content skills-animation">
 
           <div class="col-lg-6">
+
+            <div class="progress">
+              <span class="skill"><span>IT Governance</span> <i class="val">80%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+              <span class="skill"><span>Project Management</span> <i class="val">85%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+              <span class="skill"><span>Architecture &amp; Integration</span> <i class="val">90%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+              <span class="skill"><span>SQL &amp; Databases</span> <i class="val">90%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- End Skills Item -->
 
             <div class="progress">
               <span class="skill"><span>JAVA</span> <i class="val">100%</i></span>
@@ -227,16 +342,9 @@ My involvement in customer projects can range from a few days to several years, 
             </div><!-- End Skills Item -->
 
             <div class="progress">
-              <span class="skill"><span>SELENIUM</span> <i class="val">95%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-
-            <div class="progress">
               <span class="skill"><span>JavaScript</span> <i class="val">80%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
             </div><!-- End Skills Item -->
 
@@ -245,23 +353,44 @@ My involvement in customer projects can range from a few days to several years, 
           <div class="col-lg-6">
 
             <div class="progress">
-              <span class="skill"><span>Postman</span> <i class="val">90%</i></span>
+              <span class="skill"><span>Vendor Management</span> <i class="val">85%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
             </div><!-- End Skills Item -->
 
             <div class="progress">
-              <span class="skill"><span>Squash TM</span> <i class="val">95%</i></span>
+              <span class="skill"><span>Team Leadership</span> <i class="val">85%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+              <span class="skill"><span>Odoo &amp; Joget</span> <i class="val">85%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+              <span class="skill"><span>Agentic AI</span> <i class="val">90%</i></span>
               <div class="progress-bar-wrap">
                 <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
             </div><!-- End Skills Item -->
 
             <div class="progress">
+              <span class="skill"><span>Squash TM</span> <i class="val">95%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
               <span class="skill"><span>XRay</span> <i class="val">75%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100"></div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
             </div><!-- End Skills Item -->
 
@@ -279,7 +408,7 @@ My involvement in customer projects can range from a few days to several years, 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>Resume</h2>
-        <p>Technical and functional software tester with seven years of experiences in software development and web IHM, Android, iOS, API and portal test mainly in telecom, bank and insurance sectors. Defects statement and deeps analysis. Full stack Automation for any kinds of apps.</p>
+        <p>Software engineer and technical and functional tester with ten years of experience in software development and in web, Android, iOS, API and portal testing, mainly in the telecom, banking, insurance and public finance sectors. Defect reporting and in-depth analysis. Full-stack automation for all kinds of apps.</p>
       </div><!-- End Section Title -->
 
       <div class="container">
@@ -287,7 +416,7 @@ My involvement in customer projects can range from a few days to several years, 
         <div class="row">
 
           <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Sumary</h3>
+            <h3 class="resume-title">Summary</h3>
 
             <div class="resume-item pb-0">
               <h4>Moussa Diakhate</h4>
@@ -295,42 +424,36 @@ My involvement in customer projects can range from a few days to several years, 
               <ul>
                 <li>Dakar, SENEGAL</li>
                 <li>(00221)776978989</li>
-                <li>ubuntukemet@gmail.com</li>
+                <li>moussa8913@gmail.com</li>
               </ul>
-            </div><!-- Edn Resume Item -->
+            </div><!-- End Resume Item -->
 
-            <h3 class="resume-title">Education</h3>
-            <div class="resume-item">
-              <h4>Master of Computer Science</h4>
-              <h5>2014 - 2016</h5>
-              <p><em>University of Montpellier, Montpellier, France</em></p>
-              <p>I perform many projects and an internship during this master, especially in web technologies (various languages and frameworks)</p>
-            </div><!-- Edn Resume Item -->
-
-            <div class="resume-item">
-              <h4>Bachelor of Physics and applications</h4>
-              <h5>2008 - 2013</h5>
-              <p><em>University of Montpellier, Montpellier, France</em></p>
-              <p>- Computer programming in Java, Python, Matlab... <br>
-              - Acquisition of general and theoretical knowledge in physics through the realization of several group projects and dozens of practical works in the laboratory in all fields of physics. </p>
-            </div><!-- Edn Resume Item -->
-
-
-          </div>
-
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
             <h3 class="resume-title">Professional Experience</h3>
+            <div class="resume-item">
+              <h4>Senior Software Engineer, Technical Lead</h4>
+              <h5>March 2024 – Present</h5>
+              <p><em>FONGIP (Fonds de Garantie des Investissements Prioritaires), Dakar, Senegal</em></p>
+              <ul>
+                <li>Technical lead across the institution's entire application portfolio, business and support, from design to deployment and maintenance</li>
+                <li>Brought several business applications into production on an Odoo and Joget architecture, including migration of existing data</li>
+                <li>Designed support applications for internal operations: HR system, expenditure tracking, steering and risk monitoring tools</li>
+                <li>Wrote the terms of reference for a project-owner support contract to modernise the information system. Building on that, and to give the institution in-house autonomy, designed and developed the entire new integrated management system, which brings the core business applications together: guarantee appraisal, decision and monitoring, plus migration of historical data</li>
+                <li>Daily use of agentic AI: automated data extraction and processing, faster test campaigns, shorter development times, decision support</li>
+                <li>Software quality chain: requirements and test campaigns in self-hosted Squash TM, continuous integration</li>
+              </ul>
+            </div><!-- End Resume Item -->
+
             <div class="resume-item">
               <h4>QA Engineer</h4>
               <h5>July 2023 – Dec 2023</h5>
               <p><em>LVMH, Paris, France </em></p>
               <ul>
-                <li>Manual testing of APIs and the front-end, including test planning, test strategy, sensors, mapping, GPS, and related components.</li>
+                <li>Sports apps for connected watches: manual testing of APIs and the front-end, including test planning, test strategy, sensors, mapping, GPS, and related components.</li>
                 <li>Design and execution of alpha and beta tests. </li>
                 <li>Identifying and addressing anomalies, providing reports, and suggesting quality improvements.</li>
                 <li>Automated replay of sports and sleep sessions.</li>
               </ul>
-            </div><!-- Edn Resume Item -->
+            </div><!-- End Resume Item -->
 
             <div class="resume-item">
               <h4>Senior SDET</h4>
@@ -342,13 +465,18 @@ My involvement in customer projects can range from a few days to several years, 
                 <li>Integration testing in validation environment (system integration)</li>
                 <li>US grooming & refinement</li>
               </ul>
-            </div><!-- Edn Resume Item -->
+            </div><!-- End Resume Item -->
 
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <h3 class="resume-title">Earlier Experience</h3>
             <div class="resume-item">
               <h4>Lead QA Engineer</h4>
-              <h5>March 2021 – Dec 2022</h5>
-              <p><em>Deposit and Consignment Office, Paris, France</em></p>
+              <h5>March 2021 – Nov 2022</h5>
+              <p><em>Caisse des Dépôts et Consignations (Deposit and Consignment Office), via Econocom, Paris, France</em></p>
               <ul>
+                <li>Led a team of six testers within a programme of twenty people</li>
                 <li>Design and execution of test cases, test steps and test campaign in Squash Test Management</li>
                 <li>Created definition of a project test plan and test strategy document</li>
                 <li>Validation of the acceptance tests according to the business rules file</li>
@@ -357,12 +485,33 @@ My involvement in customer projects can range from a few days to several years, 
                 <li>Coached and supported other members of the team via evangelization on quality processes</li>
                 <li>Test automation with Tosca and Selenium IDE</li>
               </ul>
-            </div><!-- Edn Resume Item -->
+            </div><!-- End Resume Item -->
 
             <div class="resume-item">
-              <h4>Java/J2E Development & QA Automation Engineer</h4>
+              <h4>Test and Validation Analyst</h4>
+              <h5>Oct 2019 – Jan 2021</h5>
+              <p><em>SOGECAP (insurer of the Société Générale group), via Umanis, Paris, France</em></p>
+              <ul>
+                <li>Home insurance subscription front end for several distributors</li>
+                <li>Web service testing with FitNesse, campaigns managed in HP ALM</li>
+                <li>Claims and settlements on AS/400</li>
+              </ul>
+            </div><!-- End Resume Item -->
+
+            <div class="resume-item">
+              <h4>Developer & Tester</h4>
+              <h5>Jan 2019 – Sept 2019</h5>
+              <p><em>Orange, via Davidson, Lyon, France</em></p>
+              <ul>
+                <li>Maintenance and new features for Orange and Sosh order tracking, back end and front end</li>
+                <li>Automated tests with Jasmine, Protractor and Selenium</li>
+              </ul>
+            </div><!-- End Resume Item -->
+
+            <div class="resume-item">
+              <h4>Java/J2EE Development & QA Automation Engineer</h4>
               <h5>September 2016 - September 2018</h5>
-              <p><em>Scalian, Rennes, France</em></p>
+              <p><em>SFR, via Scalian Alyotech, Rennes, France</em></p>
               <ul>
                 <li>Participate in the development and testing of the backend and frontend</li>
                 <li>Write test booklet, create, correct and test APIs</li>
@@ -370,9 +519,31 @@ My involvement in customer projects can range from a few days to several years, 
                 <li>Continuous integration with Maven, Ant and Jenkins.</li>
                 <li>Implement and automate unit tests for the web app</li>
                 <li>Setting up and modeling the structure of the app (generation of java objects and tables with Jhipster)</li>
-                <li>Maintenance of the Back and Font-office after deployment of the app</li>
+                <li>Maintenance of the back and front office after deployment of the app</li>
               </ul>
-            </div><!-- Edn Resume Item -->
+            </div><!-- End Resume Item -->
+
+            <h3 class="resume-title">Education</h3>
+            <div class="resume-item">
+              <h4>Master of Computer Science</h4>
+              <h5>2014 - 2016</h5>
+              <p><em>University of Montpellier, Montpellier, France</em></p>
+              <p>I carried out many projects and an internship during this master, especially in web technologies (various languages and frameworks)</p>
+            </div><!-- End Resume Item -->
+
+            <div class="resume-item">
+              <h4>Bachelor of Physics and applications</h4>
+              <h5>2008 - 2013</h5>
+              <p><em>University of Montpellier, Montpellier, France</em></p>
+              <p>- Computer programming in Java, Python, Matlab... <br>
+              - Acquisition of general and theoretical knowledge in physics through the realization of several group projects and dozens of practical works in the laboratory in all fields of physics. </p>
+            </div><!-- End Resume Item -->
+
+            <div class="resume-item">
+              <h4>Scientific Baccalaureate</h4>
+              <h5>2008</h5>
+              <p><em>Lycée Moderne Troisième Millénaire, Dakar, Senegal</em></p>
+            </div><!-- End Resume Item -->
 
           </div>
 
@@ -394,9 +565,9 @@ My involvement in customer projects can range from a few days to several years, 
 
       <div class="container">
 
-        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+        <div class="project-grid">
 
-          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
+          <ul class="portfolio-filters" data-aos="fade-up" data-aos-delay="100">
             <li data-filter="*" class="filter-active">Some Projects</li>
           <!--   <li data-filter=".filter-app">App</li>
             <li data-filter=".filter-product">Product</li>
@@ -404,11 +575,11 @@ My involvement in customer projects can range from a few days to several years, 
             <li data-filter=".filter-books">Books</li> -->
           </ul><!-- End Portfolio Filters -->
 
-          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+          <div class="row gy-4 justify-content-center" data-aos="fade-up" data-aos-delay="200">
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/app-1.jpg" class="img-fluid" alt="">
+              <div class="portfolio-content">
+                <img src="assets/img/portfolio/app-1.jpg" class="img-fluid" style="--zoom: 1.35" alt="">
                 <div class="portfolio-info">
                   <h4>Project 1</h4>
                   <p>Project SI Consignation</p>
@@ -419,8 +590,8 @@ My involvement in customer projects can range from a few days to several years, 
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/bouygues.jpg" class="img-fluid" alt="">
+              <div class="portfolio-content">
+                <img src="assets/img/portfolio/bouygues.jpg" class="img-fluid" style="--zoom: 1.1" alt="">
                 <div class="portfolio-info">
                   <h4>Project 2</h4>
                   <p> Optic fiber subscription project</p>
@@ -431,7 +602,7 @@ My involvement in customer projects can range from a few days to several years, 
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-              <div class="portfolio-content h-100">
+              <div class="portfolio-content">
                 <img src="assets/img/portfolio/alabri.jpg" class="img-fluid" alt="">
                 <div class="portfolio-info">
                   <h4>Project 3</h4>
@@ -444,7 +615,7 @@ My involvement in customer projects can range from a few days to several years, 
             <!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
-              <div class="portfolio-content h-100">
+              <div class="portfolio-content">
                 <img src="assets/img/portfolio/lvmh.png" class="img-fluid" alt="">
                 <div class="portfolio-info">
                   <h4>Project 4</h4>
@@ -457,7 +628,7 @@ My involvement in customer projects can range from a few days to several years, 
             <!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <div class="portfolio-content h-100">
+              <div class="portfolio-content">
                 <img src="assets/img/portfolio/sfr.jpg" class="img-fluid" alt="">
                 <div class="portfolio-info">
                   <h4>Project 5</h4>
@@ -470,11 +641,11 @@ My involvement in customer projects can range from a few days to several years, 
             <!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-              <div class="portfolio-content h-100">
+              <div class="portfolio-content">
                 <img src="assets/img/portfolio/orange.jpg" class="img-fluid" alt="">
                 <div class="portfolio-info">
                   <h4>Project 6</h4>
-                  <p>Participation in the development and testing of functionalities for the evolution and maintenance of Orange's B2B and B2C applications. Automated testing.</p>
+                  <p>Participation in the development and testing of functionalities for the evolution and maintenance of order tracking for Orange and Sosh customers. Automated testing.</p>
                   <a href="assets/img/portfolio/orange.jpg" title="Project 6" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
 <!--                   <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a> -->
                 </div>
@@ -483,8 +654,8 @@ My involvement in customer projects can range from a few days to several years, 
             <!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/kering.jpg" class="img-fluid" alt="">
+              <div class="portfolio-content">
+                <img src="assets/img/portfolio/kering.jpg" class="img-fluid" style="--zoom: 1.5" alt="">
                 <div class="portfolio-info">
                   <h4>Project 7</h4>
                   <p>Implementation of Test Driven Development (TDD) to improve reliability and speed up development of Kering Group's ecommerce site</p>
@@ -496,11 +667,11 @@ My involvement in customer projects can range from a few days to several years, 
             <!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/ccifrance.jpg" class="img-fluid" alt="">
+              <div class="portfolio-content">
+                <img src="assets/img/portfolio/ccifrance.jpg" class="img-fluid" style="--zoom: 1.75" alt="">
                 <div class="portfolio-info">
                   <h4>Project 8</h4>
-                  <p>From scratch website development for the management of hygiene standards and services of the CCI france</p>
+                  <p>From scratch website development for the management of hygiene standards and services of CCI France</p>
                   <a href="assets/img/portfolio/ccifrance.jpg" title="Project 8" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
 <!--                   <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a> -->
                 </div>
@@ -509,7 +680,7 @@ My involvement in customer projects can range from a few days to several years, 
             <!-- End Portfolio Item -->
 
            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <div class="portfolio-content h-100">
+              <div class="portfolio-content">
                 <img src="assets/img/portfolio/sncf.jpg" class="img-fluid" alt="">
                 <div class="portfolio-info">
                   <h4>Project 9</h4>
@@ -522,7 +693,7 @@ My involvement in customer projects can range from a few days to several years, 
             <!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-              <div class="portfolio-content h-100">
+              <div class="portfolio-content">
                 <img src="assets/img/portfolio/harmonic.jpg" class="img-fluid" alt="">
                 <div class="portfolio-info">
                   <h4>Project 10</h4>
@@ -535,7 +706,7 @@ My involvement in customer projects can range from a few days to several years, 
             <!-- End Portfolio Item -->
 
 <!--             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-              <div class="portfolio-content h-100">
+              <div class="portfolio-content">
                 <img src="assets/img/portfolio/branding-3.jpg" class="img-fluid" alt="">
                 <div class="portfolio-info">
                   <h4>Branding 3</h4>
@@ -548,7 +719,7 @@ My involvement in customer projects can range from a few days to several years, 
             <!-- End Portfolio Item -->
 
 <!--             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
-              <div class="portfolio-content h-100">
+              <div class="portfolio-content">
                 <img src="assets/img/portfolio/books-3.jpg" class="img-fluid" alt="">
                 <div class="portfolio-info">
                   <h4>Books 3</h4>
@@ -580,6 +751,30 @@ My involvement in customer projects can range from a few days to several years, 
       <div class="container">
 
         <div class="row gy-4">
+
+          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="100">
+            <div class="icon flex-shrink-0"><i class="bi bi-kanban"></i></div>
+            <div>
+              <h4 class="title"><a href="/" onclick="return false;" class="stretched-link">IT project management</a></h4>
+              <p class="description">Leading projects from design to production: planning, workload and milestone tracking, risk management, coordination of teams and vendors</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="200">
+            <div class="icon flex-shrink-0"><i class="bi bi-diagram-3"></i></div>
+            <div>
+              <h4 class="title"><a href="/" onclick="return false;" class="stretched-link">Information system governance</a></h4>
+              <p class="description">Terms of reference and specifications, vendor oversight, change management and reporting to support the evolution of your information system</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="300">
+            <div class="icon flex-shrink-0"><i class="bi bi-hdd-network"></i></div>
+            <div>
+              <h4 class="title"><a href="/" onclick="return false;" class="stretched-link">Architecture and integration</a></h4>
+              <p class="description">Application architecture, integration through APIs and data migration, to connect your systems and make them reliable</p>
+            </div>
+          </div><!-- End Service Item -->
 
           <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="100">
             <div class="icon flex-shrink-0"><i class="bi bi-briefcase"></i></div>
@@ -761,7 +956,7 @@ My involvement in customer projects can range from a few days to several years, 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>Contact</h2>
-        <p>Please prefer to contact me by phone or e-mail.</p>
+        <p>Contact me by phone, by e-mail or with the form below.</p>
       </div><!-- End Section Title -->
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
@@ -775,7 +970,7 @@ My involvement in customer projects can range from a few days to several years, 
                 <i class="bi bi-geo-alt flex-shrink-0"></i>
                 <div>
                   <h3>Address</h3>
-                  <p>HLM 5, Dakar - SENEGAL</p>
+                  <p>Dakar, SENEGAL</p>
                 </div>
               </div><!-- End Info Item -->
 
@@ -792,16 +987,19 @@ My involvement in customer projects can range from a few days to several years, 
                 <i class="bi bi-envelope flex-shrink-0"></i>
                 <div>
                   <h3>Email Us</h3>
-                  <p>ubuntukemet@gmail.com</p>
+                  <p>moussa8913@gmail.com</p>
                 </div>
               </div><!-- End Info Item -->
 
-              <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d48389.78314118045!2d-74.006138!3d40.710059!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a22a3bda30d%3A0xb89d1fe6bc499443!2sDowntown%20Conference%20Center!5e0!3m2!1sen!2sus!4v1676961268712!5m2!1sen!2sus" frameborder="0" style="border:0; width: 100%; height: 270px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              <iframe src="https://www.google.com/maps?q=Dakar,+S%C3%A9n%C3%A9gal&amp;z=12&amp;output=embed" title="Map of Dakar, Senegal" frameborder="0" style="border:0; width: 100%; height: 270px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
             </div>
           </div>
 
           <div class="col-lg-7">
-            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+            <form id="contact-form" action="https://api.web3forms.com/submit" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+              <input type="hidden" name="access_key" value="958b2f76-63f5-40bd-ba2a-9d18febafe75">
+              <input type="hidden" name="from_name" value="Portfolio contact form">
+              <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off" aria-hidden="true">
               <div class="row gy-4">
 
                 <div class="col-md-6">
@@ -821,7 +1019,7 @@ My involvement in customer projects can range from a few days to several years, 
 
                 <div class="col-md-12">
                   <label for="message-field" class="pb-2">Message</label>
-                  <textarea class="form-control" name="message" rows="10" id="message-field" placeholder="Please prefer to contact me by phone or e-mail." disabled required=""></textarea>
+                  <textarea class="form-control" name="message" rows="10" id="message-field" placeholder="Write your message here" required=""></textarea>
                 </div>
 
                 <div class="col-md-12 text-center">
@@ -829,7 +1027,7 @@ My involvement in customer projects can range from a few days to several years, 
                   <div class="error-message"></div>
                   <div class="sent-message">Your message has been sent. Thank you!</div>
 
-                  <button disabled type="submit">Send Message</button>
+                  <button type="submit">Send Message</button>
                 </div>
 
               </div>
@@ -848,14 +1046,14 @@ My involvement in customer projects can range from a few days to several years, 
 
     <div class="container">
       <div class="copyright text-center ">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">iPortfolio</strong> <span>All Rights Reserved</span></p>
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">Moussa DIAKHATE</strong> <span>All Rights Reserved</span></p>
       </div>
       <div class="credits">
         <!-- All the links in the footer should remain intact. -->
         <!-- You can delete the links only if you've purchased the pro version. -->
         <!-- Licensing information: https://bootstrapmade.com/license/ -->
         <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
-        Designed by <a href="/" onclick="return false;">BootstrapMade</a>
+        Designed by <a href="https://bootstrapmade.com/" target="_blank" rel="noopener">BootstrapMade</a>
       </div>
     </div>
 
@@ -869,7 +1067,6 @@ My involvement in customer projects can range from a few days to several years, 
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/typed.js/typed.umd.js"></script>
   <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
@@ -881,6 +1078,60 @@ My involvement in customer projects can range from a few days to several years, 
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+
+  <!-- Contact form: sends through Web3Forms, since GitHub Pages runs no server code -->
+  <script>
+    (function () {
+      var form = document.getElementById('contact-form');
+      var loading = form.querySelector('.loading');
+      var error = form.querySelector('.error-message');
+      var sent = form.querySelector('.sent-message');
+      var button = form.querySelector('button[type="submit"]');
+      var email = 'moussa8913@gmail.com';
+
+      function show(el) {
+        [loading, error, sent].forEach(function (x) { x.classList.toggle('d-block', x === el); });
+      }
+
+      function fail(text) {
+        error.textContent = text + ' Please write to ' + email + '.';
+        show(error);
+      }
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        if (form.elements.access_key.value === 'WEB3FORMS_ACCESS_KEY_HERE') {
+          fail('This form is not active yet.');
+          return;
+        }
+        show(loading);
+        button.disabled = true;
+        fetch(form.action, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(Object.fromEntries(new FormData(form)))
+        }).then(function (response) {
+          return response.json().then(function (data) {
+            if (!response.ok || !data.success) throw new Error('refused');
+            show(sent);
+            form.reset();
+          });
+        }).catch(function () {
+          fail('Your message could not be sent.');
+        }).then(function () {
+          button.disabled = false;
+        });
+      });
+    })();
+  </script>
+
+  <!-- Age updates by itself every year -->
+  <script>
+    (function () {
+      var d = new Date();
+      document.getElementById('age').textContent = d.getFullYear() - 1989 - (d.getMonth() < 6 ? 1 : 0);
+    })();
+  </script>
 
 </body>
 

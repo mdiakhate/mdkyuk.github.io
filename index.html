@@ -55,6 +55,42 @@
       font-size: 14px;
       line-height: 1.4;
     }
+
+    /* Second button, to go down: same look as the back-to-top one */
+    .scroll-top.active {
+      bottom: 69px;
+    }
+
+    .scroll-down {
+      position: fixed;
+      visibility: hidden;
+      opacity: 0;
+      right: 15px;
+      bottom: -15px;
+      z-index: 99999;
+      background-color: var(--accent-color);
+      width: 44px;
+      height: 44px;
+      border-radius: 50px;
+      transition: all 0.4s;
+    }
+
+    .scroll-down i {
+      font-size: 24px;
+      color: var(--contrast-color);
+      line-height: 0;
+    }
+
+    .scroll-down:hover {
+      background-color: color-mix(in srgb, var(--accent-color), transparent 20%);
+      color: var(--contrast-color);
+    }
+
+    .scroll-down.active {
+      visibility: visible;
+      opacity: 1;
+      bottom: 15px;
+    }
   </style>
 
   <!-- =======================================================
@@ -128,7 +164,7 @@
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
         <h2>Moussa Diakhate</h2>
-        <p>I'm <span class="typed" data-typed-items="IT Project Manager, Quality Assurance Engineer, Software Development Engineer in Test, Software Developer, Technical Lead, Automation Tester, QA Manager">IT Project Manager</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
+        <p>I'm <span class="typed" data-typed-items="IT Project Manager, Quality Assurance Engineer, Software Development Engineer in Test, Software Developer, Technical Lead, AI Engineer, Automation Tester, QA Manager">IT Project Manager</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
       </div>
 
     </section><!-- /Hero Section -->
@@ -139,9 +175,7 @@
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>About</h2>
-        <p>As an old full-stack developer, I was able to work in the various phases of building websites, web applications, mobile applications or software in general. Once I've actively participated in all these phases before and during my specialization in testing, I'm in a position to globally ensure the quality requirements of these different types of applications. <br> <br> Thanks to my 10 years' experience, in almost all cases I'm able to come up with hard-hitting value propositions that strike a reasonable balance between the optimum level of quality required and the budget invested in the project. In other words, my aim is to combine the satisfaction of site or software users with that of management. <br><br>
-
-My involvement in customer projects can range from a few days to several years, depending on requirements. In fact, my role is not only to advise, but also to provide concrete solutions in line with the customer's requirements.</p>
+        <p>I am a senior software engineer with ten years of experience, specialised in the integration and quality of information systems, financial ones in particular. I have been a developer, a tester and a test manager, in France and then in Senegal, for organisations in banking, insurance, telecoms, industry and public finance. <br> <br> Since March 2024, I have been technical lead at FONGIP, Senegal's priority investment guarantee fund, across its entire application portfolio, from design to deployment and maintenance. I have brought several business applications into production, written the terms of reference for modernising the information system, and designed and developed its new integrated management system. I also use agentic AI every day, to process data, speed up testing and shorten development times. <br> <br> My focus today is on leading projects from end to end: understanding the need, choosing the architecture, coordinating teams and vendors, and delivering reliable software that people really use.</p>
       </div><!-- End Section Title -->
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
@@ -151,18 +185,18 @@ My involvement in customer projects can range from a few days to several years, 
             <img src="assets/img/pp.jpg" class="img-fluid" alt="">
           </div>
           <div class="col-lg-8 content">
-            <h2>QA Lead & Senior Software Engineer in Test</h2>
+            <h2>Technical Lead &amp; IT Project Manager</h2>
             <p class="fst-italic py-3">
-             I specialize in software quality. I understand that in today's environment, ensuring software quality is crucial to maintaining end-user satisfaction, operational efficiency and budgetary effectiveness.
+             I lead projects from needs analysis to production, and I stay hands-on with architecture, development and quality.
             </p>
             <p>
-              Since March 2024, I have been technical lead at FONGIP, Senegal's priority investment guarantee fund, where I design, build and deploy the institution's applications.
+              At Caisse des Dépôts et Consignations, I managed a team of six testers within a programme of twenty people. At FONGIP, I work with the business departments and with vendors, from specifications to acceptance testing.
             </p>
             <div class="row">
               <div class="col-lg-6">
                 <ul>
                   <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>June 1989</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Position:</strong> <span>Technical Lead, FONGIP</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Position:</strong> <span>Senior Software Developer</span></li>
                   <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+221 776978989</span></li>
                   <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Dakar, SENEGAL</span></li>
                 </ul>
@@ -408,7 +442,7 @@ My involvement in customer projects can range from a few days to several years, 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>Resume</h2>
-        <p>Software engineer and technical and functional tester with ten years of experience in software development and in web, Android, iOS, API and portal testing, mainly in the telecom, banking, insurance and public finance sectors. Defect reporting and in-depth analysis. Full-stack automation for all kinds of apps.</p>
+        <p>Senior software engineer and technical lead with ten years of experience in software development, systems integration and software quality, mainly in the telecom, banking, insurance and public finance sectors. From needs analysis and architecture to acceptance testing and production.</p>
       </div><!-- End Section Title -->
 
       <div class="container">
@@ -420,7 +454,7 @@ My involvement in customer projects can range from a few days to several years, 
 
             <div class="resume-item pb-0">
               <h4>Moussa Diakhate</h4>
-              <p><em>My educational and professional background has enabled me to acquire a wide range of technical and functional skills, enabling me to position myself effectively as a pure player in the field of quality assurance.</em></p>
+              <p><em>After starting out in Java development and then leading software testing, I now work as a technical lead, from design to deployment and maintenance. This background lets me run a project from start to finish: needs analysis, architecture, development, team and vendor coordination, and acceptance testing.</em></p>
               <ul>
                 <li>Dakar, SENEGAL</li>
                 <li>(00221)776978989</li>
@@ -559,8 +593,7 @@ My involvement in customer projects can range from a few days to several years, 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>Portfolio</h2>
-        <p> As a pure player, I offer a complete range of value chains tailored to customers' specific needs. This can range from simple manual testing to the management of large test teams, including technical aspects such as algorithmic test automation.
-</p>
+        <p>A selection of the projects I worked on as a developer, tester and test manager before becoming a technical lead. My part ranged from building features and automating tests to managing a test team, and this is the experience I now bring to leading projects.</p>
       </div><!-- End Section Title -->
 
       <div class="container">
@@ -1060,7 +1093,10 @@ My involvement in customer projects can range from a few days to several years, 
   </footer>
 
   <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Back to top"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Scroll Down -->
+  <a href="#footer" id="scroll-down" class="scroll-down d-flex align-items-center justify-content-center" aria-label="Go to bottom"><i class="bi bi-arrow-down-short"></i></a>
 
   <!-- Preloader -->
   <div id="preloader"></div>
@@ -1122,6 +1158,24 @@ My involvement in customer projects can range from a few days to several years, 
           button.disabled = false;
         });
       });
+    })();
+  </script>
+
+  <!-- Button to go to the bottom of the page: hidden once there -->
+  <script>
+    (function () {
+      var down = document.getElementById('scroll-down');
+      function toggle() {
+        var left = document.documentElement.scrollHeight - window.innerHeight - window.scrollY;
+        down.classList.toggle('active', left > 100);
+      }
+      down.addEventListener('click', function (event) {
+        event.preventDefault();
+        window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' });
+      });
+      window.addEventListener('load', toggle);
+      window.addEventListener('resize', toggle);
+      document.addEventListener('scroll', toggle);
     })();
   </script>
 
